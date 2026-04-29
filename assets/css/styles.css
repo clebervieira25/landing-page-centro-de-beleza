@@ -131,6 +131,47 @@ header button {
   animation: logoFloat 4.8s ease-in-out infinite;
 }
 
+.hero-professional-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+  padding: 0.55rem 1rem 0.55rem 0.55rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 18px 54px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(14px);
+}
+
+.hero-professional-chip img {
+  width: 4rem;
+  height: 4rem;
+  flex: 0 0 auto;
+  border: 2px solid rgba(241, 200, 207, 0.72);
+  border-radius: 999px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.hero-professional-chip strong,
+.hero-professional-chip span {
+  display: block;
+}
+
+.hero-professional-chip strong {
+  color: #fbf7f3;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.hero-professional-chip span {
+  margin-top: 0.12rem;
+  color: rgba(251, 247, 243, 0.68);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
 .section-kicker {
   position: relative;
   margin-bottom: 0.8rem;
