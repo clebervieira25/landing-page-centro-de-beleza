@@ -10,29 +10,45 @@ O projeto foi desenvolvido em HTML, Tailwind CSS via CDN, CSS customizado e Java
 
 ```text
 .
-├── index.html
-├── README.md
-└── assets/
-    ├── css/
-    │   └── styles.css
-    ├── images/
-    │   ├── logo-centro-beleza.svg
-    │   └── imagens locais de apoio
-    └── js/
-        ├── main.js
-        ├── animations/
-        │   └── reveal.js
-        ├── components/
-        │   ├── menu.js
-        │   ├── whatsapp.js
-        │   └── year.js
-        └── config/
-            └── site-config.js
+|-- index.html
+|-- README.md
+|-- .nojekyll
+`-- assets/
+    |-- css/
+    |   `-- styles.css
+    |-- images/
+    |   |-- logo-centro-beleza.svg
+    |   `-- imagens locais de apoio
+    `-- js/
+        |-- main.js
+        |-- animations/
+        |   `-- reveal.js
+        |-- components/
+        |   |-- menu.js
+        |   |-- whatsapp.js
+        |   `-- year.js
+        `-- config/
+            `-- site-config.js
 ```
 
 ## Como usar
 
 Abra o arquivo `index.html` diretamente no navegador.
+
+## GitHub Pages
+
+Este projeto esta pronto para publicar pelo GitHub Pages usando a branch `main` e a pasta raiz (`/root`).
+
+Depois de enviar para o GitHub:
+
+1. Acesse o repositorio no GitHub.
+2. Entre em `Settings`.
+3. Abra `Pages`.
+4. Em `Build and deployment`, escolha `Deploy from a branch`.
+5. Selecione a branch `main` e a pasta `/root`.
+6. Clique em `Save`.
+
+O arquivo `.nojekyll` foi incluido para garantir que o GitHub Pages publique os arquivos estaticos exatamente como estao.
 
 ## Personalizacao
 
