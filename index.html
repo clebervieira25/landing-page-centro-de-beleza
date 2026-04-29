@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Centro de beleza - atendimento profissional para cabelos, tratamentos capilares, escova, corte e finalizacao."
+    />
+    <title>Centro de beleza | Hair Beauty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              beauty: {
+                rose: "#b85d69",
+                wine: "#74363e",
+                blush: "#f1c8cf",
+                ivory: "#fbf7f3",
+                sage: "#6f826c",
+                charcoal: "#242124",
+              },
+            },
+            fontFamily: {
+              display: ["Playfair Display", "serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="dark-site bg-beauty-charcoal text-white antialiased">
+    <header class="fixed left-0 top-0 z-50 w-full border-b border-white/30 bg-beauty-ivory/88 backdrop-blur-xl">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+        <a href="#inicio" class="flex items-center gap-3" aria-label="Centro de beleza">
+          <img class="h-10 w-10" src="assets/images/logo-centro-beleza.svg" alt="Logo Centro de beleza" />
+          <span class="font-display text-xl font-bold text-beauty-wine">Centro de beleza</span>
+        </a>
+
+        <button
+          id="menuButton"
+          class="grid h-10 w-10 place-items-center rounded-full border border-beauty-blush text-beauty-wine md:hidden"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div id="navMenu" class="hidden items-center gap-7 text-sm font-semibold text-beauty-wine md:flex">
+          <a class="nav-link" href="#profissional">Profissional</a>
+          <a class="nav-link" href="#servicos">Servicos</a>
+          <a class="nav-link" href="#referencias">Referencias</a>
+          <a class="nav-link" href="#resultado">Resultados</a>
+          <a class="nav-link" href="#contato">Contato</a>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="hidden border-t border-beauty-blush/60 bg-beauty-ivory px-5 pb-4 md:hidden">
+        <a class="mobile-link" href="#profissional">Profissional</a>
+        <a class="mobile-link" href="#servicos">Servicos</a>
+        <a class="mobile-link" href="#referencias">Referencias</a>
+        <a class="mobile-link" href="#resultado">Resultados</a>
+        <a class="mobile-link" href="#contato">Contato</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="relative isolate overflow-hidden pt-24">
+        <div class="absolute inset-0 -z-10">
+          <img
+            class="h-full w-full object-cover"
+            src="https://images.pexels.com/photos/3992877/pexels-photo-3992877.jpeg?auto=compress&cs=tinysrgb&w=1800"
+            alt="Ambiente moderno de salao de beleza"
+          />
+          <div class="absolute inset-0 bg-gradient-to-b from-beauty-ivory/50 via-beauty-ivory/82 to-beauty-ivory"></div>
+        </div>
+
+        <div class="mx-auto grid min-h-[calc(92vh-6rem)] max-w-6xl items-center gap-10 px-5 py-10 lg:grid-cols-[1fr_0.95fr]">
+          <div class="max-w-2xl">
+            <p class="reveal reveal-delay-1 mb-4 inline-flex rounded-full border border-beauty-blush bg-white/70 px-4 py-2 text-sm font-bold text-beauty-wine shadow-sm">
+              Hair beauty | atendimento personalizado
+            </p>
+            <h1 class="reveal reveal-delay-2 font-display text-5xl font-bold leading-tight text-beauty-wine sm:text-6xl lg:text-7xl">
+              Cabelos cuidados com tecnica, leveza e elegancia.
+            </h1>
+            <p class="reveal reveal-delay-3 mt-6 max-w-xl text-lg leading-8 text-zinc-700">
+              O Centro de beleza valoriza cada detalhe do seu visual, com servicos de cabelo feitos para realcar sua
+              identidade, sua rotina e sua autoestima.
+            </p>
+            <div class="reveal reveal-delay-4 mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                id="heroWhatsapp"
+                class="whatsapp-cta inline-flex items-center justify-center gap-3 rounded-full bg-[#25D366] px-7 py-4 text-base font-extrabold text-white shadow-xl shadow-green-900/15 transition hover:-translate-y-0.5 hover:bg-[#1fb85a]"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                Agendar pelo WhatsApp
+              </a>
+              <a
+                class="inline-flex items-center justify-center rounded-full border border-beauty-rose px-7 py-4 text-base font-bold text-beauty-wine transition hover:bg-white/70"
+                href="#servicos"
+              >
+                Ver servicos
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal reveal-from-right relative mx-auto w-full max-w-md">
+            <div class="logo-float absolute left-1/2 top-0 z-20 grid h-24 w-24 -translate-x-1/2 -translate-y-4 place-items-center rounded-full bg-white shadow-2xl shadow-beauty-wine/15">
+              <img class="h-20 w-20" src="assets/images/logo-centro-beleza.svg" alt="Logo Centro de beleza" />
+            </div>
+            <div class="hero-photo-frame hero-photo-glow overflow-hidden rounded-[2rem] border-[10px] border-white bg-white shadow-2xl shadow-beauty-wine/20">
+              <img
+                class="h-full w-full object-cover"
+                src="https://images.pexels.com/photos/3992873/pexels-photo-3992873.jpeg?auto=compress&cs=tinysrgb&w=1100"
+                alt="Profissional de beleza atendendo cliente no salao"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="profissional" class="bg-white py-20">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div class="reveal overflow-hidden rounded-3xl">
+            <img
+              class="aspect-[4/5] w-full object-cover"
+              src="https://images.pexels.com/photos/3992865/pexels-photo-3992865.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Atendimento de beleza capilar em salao"
+            />
+          </div>
+          <div class="reveal reveal-from-right">
+            <p class="section-kicker">Sobre a profissional</p>
+            <h2 class="section-title">Um cuidado pensado para o seu cabelo e para o seu momento.</h2>
+            <p class="mt-5 text-lg leading-8 text-zinc-700">
+              Com atendimento acolhedor e olhar tecnico, a profissional do Centro de beleza cria experiencias sob medida
+              para quem busca fios mais bonitos, saudaveis e bem finalizados.
+            </p>
+            <div class="mt-8 grid gap-4 sm:grid-cols-3">
+              <div class="stat-card reveal reveal-delay-1">
+                <strong>Hair</strong>
+                <span>especialidade principal</span>
+              </div>
+              <div class="stat-card reveal reveal-delay-2">
+                <strong>1:1</strong>
+                <span>atendimento individual</span>
+              </div>
+              <div class="stat-card reveal reveal-delay-3">
+                <strong>Detalhe</strong>
+                <span>acabamento cuidadoso</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos" class="py-20">
+        <div class="mx-auto max-w-6xl px-5">
+          <div class="reveal max-w-2xl">
+            <p class="section-kicker">Servicos</p>
+            <h2 class="section-title">Tudo para deixar seu cabelo com presenca.</h2>
+          </div>
+
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <article class="service-card reveal reveal-delay-1">
+              <img
+                src="https://images.pexels.com/photos/3993442/pexels-photo-3993442.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Corte e finalizacao de cabelo"
+              />
+              <div>
+                <h3>Corte e finalizacao</h3>
+                <p>Formato, movimento e acabamento para valorizar o rosto e facilitar sua rotina.</p>
+              </div>
+            </article>
+            <article class="service-card reveal reveal-delay-2">
+              <img
+                src="https://images.pexels.com/photos/29189946/pexels-photo-29189946.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Tratamento capilar profissional"
+              />
+              <div>
+                <h3>Tratamentos capilares</h3>
+                <p>Protocolos para nutricao, brilho, resistencia e recuperacao dos fios.</p>
+              </div>
+            </article>
+            <article class="service-card reveal reveal-delay-3">
+              <img
+                src="https://images.pexels.com/photos/5368632/pexels-photo-5368632.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Escova e styling de cabelo"
+              />
+              <div>
+                <h3>Escova e styling</h3>
+                <p>Finalizacao polida para eventos, trabalho ou aquele compromisso especial.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="referencias" class="bg-white py-20">
+        <div class="mx-auto max-w-6xl px-5">
+          <div class="reveal flex flex-col justify-between gap-5 md:flex-row md:items-end">
+            <div class="max-w-2xl">
+              <p class="section-kicker">Referencias visuais</p>
+              <h2 class="section-title">Ideias de cuidado, brilho e finalizacao.</h2>
+            </div>
+            <p class="max-w-sm text-base leading-7 text-zinc-600">
+              Imagens de referencia para compor a apresentacao. Depois voce pode substituir por fotos reais do espaco,
+              da profissional e dos resultados.
+            </p>
+          </div>
+
+          <div class="reference-grid mt-10">
+            <article class="reference-card reveal reveal-delay-1">
+              <img
+                src="https://images.pexels.com/photos/3993320/pexels-photo-3993320.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Referencia de coloracao e cabelo com brilho"
+              />
+              <span>Brilho e movimento</span>
+            </article>
+            <article class="reference-card reveal reveal-delay-2">
+              <img
+                src="https://images.pexels.com/photos/8467967/pexels-photo-8467967.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Referencia de corte e cuidado capilar"
+              />
+              <span>Tratamento capilar</span>
+            </article>
+            <article class="reference-card reveal reveal-delay-3">
+              <img
+                src="https://images.pexels.com/photos/3992875/pexels-photo-3992875.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Referencia de atendimento e finalizacao"
+              />
+              <span>Escova e styling</span>
+            </article>
+            <article class="reference-card reveal reveal-delay-4">
+              <img
+                src="https://images.pexels.com/photos/3992866/pexels-photo-3992866.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Referencia de ambiente de salao de beleza"
+              />
+              <span>Ambiente acolhedor</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="resultado" class="bg-beauty-charcoal py-20 text-white">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div class="reveal">
+            <p class="section-kicker text-beauty-blush">Resultados</p>
+            <h2 class="font-display text-4xl font-bold leading-tight sm:text-5xl">
+              Visual bonito, cabelo alinhado e experiencia tranquila.
+            </h2>
+            <p class="mt-5 text-lg leading-8 text-white/75">
+              Do diagnostico a finalizacao, cada etapa e feita com atencao para entregar um resultado natural, elegante e
+              coerente com seu estilo.
+            </p>
+          </div>
+          <div class="reveal reveal-from-right grid grid-cols-2 gap-4">
+            <img
+              class="gallery-img floating-card"
+              src="https://images.pexels.com/photos/3993446/pexels-photo-3993446.jpeg?auto=compress&cs=tinysrgb&w=900"
+              alt="Cabelo com brilho apos tratamento"
+            />
+            <img
+              class="gallery-img floating-card translate-y-8"
+              src="https://images.pexels.com/photos/3992877/pexels-photo-3992877.jpeg?auto=compress&cs=tinysrgb&w=900"
+              alt="Finalizacao de cabelo em salao"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="bg-white py-20">
+        <div class="reveal mx-auto max-w-5xl px-5 text-center">
+          <p class="section-kicker">Agendamento</p>
+          <h2 class="section-title mx-auto max-w-3xl">Reserve seu horario no Centro de beleza.</h2>
+          <p class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-zinc-700">
+            Chame no WhatsApp para consultar horarios, servicos disponiveis e receber um atendimento feito com carinho.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <a
+              id="footerWhatsapp"
+              class="whatsapp-cta inline-flex items-center justify-center gap-3 rounded-full bg-[#25D366] px-8 py-4 text-base font-extrabold text-white shadow-xl shadow-green-900/15 transition hover:-translate-y-0.5 hover:bg-[#1fb85a]"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              Agendar agora
+            </a>
+            <div class="flex items-center gap-3">
+              <a class="social-link instagram-icon" href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a class="social-link facebook-icon" href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a class="social-link tiktok-icon" href="#" aria-label="TikTok">
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a
+      id="floatingWhatsapp"
+      class="whatsapp-cta fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-3xl text-white shadow-2xl shadow-green-900/25 transition hover:scale-105"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Agendar pelo WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <footer class="border-t border-beauty-blush/50 bg-beauty-ivory py-6 text-center text-sm text-zinc-600">
+      <p>Centro de beleza &copy; <span id="currentYear"></span>. Todos os direitos reservados.</p>
+    </footer>
+
+    <script defer src="assets/js/config/site-config.js"></script>
+    <script defer src="assets/js/components/whatsapp.js"></script>
+    <script defer src="assets/js/components/menu.js"></script>
+    <script defer src="assets/js/components/year.js"></script>
+    <script defer src="assets/js/animations/reveal.js"></script>
+    <script defer src="assets/js/main.js"></script>
+  </body>
+</html>

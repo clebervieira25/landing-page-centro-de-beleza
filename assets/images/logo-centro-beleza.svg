@@ -1,0 +1,9 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="240" rx="120" fill="#FBF7F3"/>
+  <circle cx="120" cy="120" r="98" stroke="#B85D69" stroke-width="6"/>
+  <path d="M74 142c20-47 71-62 98-31 18 21 5 53-28 61-23 6-51-4-70-30Z" fill="#74363E"/>
+  <path d="M83 139c21-27 51-36 77-23-25-4-50 8-65 33-4-3-8-6-12-10Z" fill="#F1C8CF"/>
+  <path d="M81 86c11-14 27-21 47-21 27 0 51 18 58 44-22-25-63-33-99-8-7 5-12-7-6-15Z" fill="#B85D69"/>
+  <text x="120" y="126" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#FBF7F3">CB</text>
+  <text x="120" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#74363E">BELEZA</text>
+</svg>
